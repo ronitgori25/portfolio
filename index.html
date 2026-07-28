@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — Calm & Interactive</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="logo" href="#">Your Name</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" id="home">
+        <div class="hero-text">
+          <h1>Calm. Clean. Interactive.</h1>
+          <p>I'm a designer & developer building thoughtful digital experiences.</p>
+          <a class="cta" href="#projects">View Projects</a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/placeholder1.svg" alt="Artwork placeholder">
+        </div>
+      </section>
+
+      <section class="about container" id="about">
+        <h2>About Me</h2>
+        <p>I focus on clarity, accessible interactions, and calm visual design. I build web experiences using modern tools and a user-centered approach.</p>
+      </section>
+
+      <section class="projects container" id="projects">
+        <h2>Selected Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-title="Project Alpha" data-desc="A calm dashboard for tracking wellness metrics." data-img="assets/placeholder2.svg">
+            <img src="assets/placeholder2.svg" alt="Project thumbnail">
+            <h3>Project Alpha</h3>
+            <p class="muted">Dashboard · Design</p>
+            <button class="open-details">Details</button>
+          </article>
+
+          <article class="project-card" data-title="Project Beta" data-desc="Interactive prototype for a meditation app." data-img="assets/placeholder1.svg">
+            <img src="assets/placeholder1.svg" alt="Project thumbnail">
+            <h3>Project Beta</h3>
+            <p class="muted">Prototype · Motion</p>
+            <button class="open-details">Details</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2>Contact</h2>
+        <p>Interested in collaborating? Send a message.</p>
+        <form class="contact-form" action="mailto:you@example.com" method="get" enctype="text/plain">
+          <input name="name" placeholder="Your name" required>
+          <input name="email" placeholder="Email" required>
+          <textarea name="message" rows="5" placeholder="Message"></textarea>
+          <button type="submit" class="cta">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Made with calm colors • © <span id="year"></span></div>
+    </footer>
+
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true">
+        <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+        <img id="modalImg" src="" alt=""/>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
